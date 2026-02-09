@@ -1,0 +1,1 @@
+add_library(SearchEngine FilesCreate.h FilesCreate.cpp FilesFind.h FilesFind.cpp)
